@@ -712,4 +712,5 @@ Icarus Verilog
 GTKWave
 Digital Design
 Hardware Verification
+VerilogHDL
 ```
